@@ -1,4 +1,4 @@
-baseURL = "https://counterpositions.github.io/counterpositions"
+baseURL = "https://counterpositions.github.io/"
 languageCode = "en-us"
 title = "Counterpositions"
 theme = "PaperMod"
