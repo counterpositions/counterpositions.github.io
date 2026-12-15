@@ -2,7 +2,7 @@
 
 backend:
   name: github
-  repo: counterpositions/counterpositions-site
+  repo: counterpositions/counterpositions.github.io
   branch: main
   auth_type: additions
   base_url: https://sveltia-cms-additions.magnuse.workers.dev
