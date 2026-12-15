@@ -1,0 +1,23 @@
+baseURL = "https://counterpositions.github.io/counterpositions"
+languageCode = "en-us"
+title = "Counterpositions"
+theme = "PaperMod"
+
+[params]
+  comments = true
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "Posts"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
+    weight = 20
